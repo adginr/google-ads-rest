@@ -19,15 +19,15 @@
 		"release": "pnpm build && changeset publish"
 	},
 	"devDependencies": {
-		"@changesets/changelog-github": "^1.0.1",
-		"@changesets/cli": "^3.0.3",
+		"@changesets/changelog-github": "^2.0.0",
+		"@changesets/cli": "^3.1.0",
 		"@types/node": "^24",
-		"oxlint": "^1.94.0",
-		"oxlint-tsgolint": "^7.0.2007",
+		"oxlint": "^1.96.0",
+		"oxlint-tsgolint": "^7.0.2009",
 		"prettier": "^3.10.1",
 		"publint": "^0.3.25",
 		"tsdown": "^0.23.7",
 		"typescript": "~7.0.2",
-		"vitest": "^5.1.0"
+		"vitest": "^5.1.2"
 	}
 }
